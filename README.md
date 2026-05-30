@@ -84,7 +84,7 @@ function UserCard({ user }) {
 
 ### 3. `Footer.jsx`
 
-Komponen penutup yang muncul di paling bawah halaman. Isinya simpel hak cipta dan keterangan bahwa data diambil dari JSONPlaceholder.
+Komponen penutup yang muncul di paling bawah halaman. Isinya hak cipta dan keterangan bahwa data diambil dari JSONPlaceholder.
 
 ```jsx
 function Footer() {

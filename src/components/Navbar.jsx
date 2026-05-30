@@ -6,8 +6,7 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-brand">
         < img src={logo} alt="Logo" className="logo" />
-      </div>
-      
+      </div>   
       <p>Temukan & ikuti orang-orang menarik</p>
     </nav>
   );
